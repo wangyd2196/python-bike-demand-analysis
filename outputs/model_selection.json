@@ -1,0 +1,54 @@
+{
+  "selected_model": "HistGradientBoosting",
+  "tuning": [
+    {
+      "model": "Ridge",
+      "best_params": {
+        "alpha": 10.0
+      },
+      "best_cv_rmse": 94.17802140454724,
+      "best_cv_std": 21.46671876986661,
+      "n_candidates": 3,
+      "fold_rmse": [
+        109.25932961559228,
+        63.819706833950434,
+        109.45502776409901
+      ],
+      "fit_seconds": 0.4137090998701751
+    },
+    {
+      "model": "RandomForest",
+      "best_params": {
+        "max_depth": null,
+        "min_samples_leaf": 2
+      },
+      "best_cv_rmse": 97.73101694038314,
+      "best_cv_std": 21.086960273498626,
+      "n_candidates": 4,
+      "fold_rmse": [
+        114.20827405005694,
+        67.96647751119666,
+        111.01829925989585
+      ],
+      "fit_seconds": 40.82640410005115
+    },
+    {
+      "model": "HistGradientBoosting",
+      "best_params": {
+        "learning_rate": 0.08,
+        "max_leaf_nodes": 15
+      },
+      "best_cv_rmse": 82.01980446728744,
+      "best_cv_std": 20.699013403684393,
+      "n_candidates": 6,
+      "fold_rmse": [
+        93.79284697853922,
+        52.92293344372284,
+        99.34363297960029
+      ],
+      "fit_seconds": 19.963702599983662
+    }
+  ],
+  "criterion": "开发集三折平均 RMSE 最小",
+  "test_used_for_selection": false
+}

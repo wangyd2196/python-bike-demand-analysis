@@ -1,0 +1,60 @@
+数据来源与引用
+来源页面核对日期：2026-12-04
+原始ZIP首次保留日期：2026-11-29（见data/raw/provenance.json）
+
+1. 数据集及许可
+Fanaee-T, H. (2013). Bike Sharing [Dataset]. UCI Machine Learning Repository.
+DOI：https://doi.org/10.24432/C5W894
+主页：https://archive.ics.uci.edu/dataset/275/bike%2Bsharing%2Bdataset
+原始ZIP：https://archive.ics.uci.edu/static/public/275/bike%2Bsharing%2Bdataset.zip
+许可：Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+发布压缩包固定SHA-256：
+b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401
+包内hour.csv SHA-256：
+e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f
+包内day.csv SHA-256：
+a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be
+包内Readme.txt SHA-256：
+b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175
+
+2. 真实运营记录来源
+Capital Bikeshare. System Data.
+https://capitalbikeshare.com/system-data
+本项目采用UCI发布的2011—2012年小时、日聚合版本。
+租赁记录源于Capital Bikeshare运营日志；发布者添加了天气和日历字段。
+UCI包内Readme.txt将天气来源列为Freemeteo，不是NOAA。
+data/raw保存UCI原始发布文件，含义是未被本项目改写的发布数据，不是逐笔订单原件。
+data/processed中的日期、交互特征及时间划分由这些真实观测计算生成。
+
+3. 原始研究论文
+Fanaee-T, H., & Gama, J. (2014). Event labeling combining ensemble detectors
+and background knowledge. Progress in Artificial Intelligence, 2, 113–127.
+https://doi.org/10.1007/s13748-013-0040-3
+2013年在线发表，2014年卷期出版。
+
+4. 分析方法官方文档
+scikit-learn. Time-related feature engineering.
+https://scikit-learn.org/stable/auto_examples/applications/plot_cyclical_feature_engineering.html
+scikit-learn. TimeSeriesSplit.
+https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html
+scikit-learn. HistGradientBoostingRegressor.
+https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html
+
+5. Notebook环境官方文档
+JupyterLab. Installation.
+https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html
+IPython. Installing the IPython kernel.
+https://ipython.readthedocs.io/en/stable/install/kernel_install.html
+JupyterLab 4.6.7发布信息（2026-12-03）：
+https://pypi.org/project/jupyterlab/4.6.7/
+
+口径核验
+— hour.csv实际为17379条、17列；day.csv为731天。UCI网页元数据中的17389与文件不符，样本量按文件读取。
+— 2011-01-01至2012-12-31应有17544个小时，发布文件缺165个小时。本项目不补零、不插值。
+— 小时cnt加总与day.csv中731个日总量逐日一致，总量3292679次。
+— casual + registered = cnt；两个分项不作为cnt的预测特征。
+— 历史Readme与当前网页的温度归一化和季节名称有差异，模型保留原始归一化温度、湿度、风速和季节编码，不反推摄氏度。
+— 模型使用同小时实际天气，评价的是给定天气条件的系统级需求估计；未使用未来天气预报验证提前一天的预测。
+— 数据来源核验时间与模型训练时间分别记录，不把本地ZIP重新解压日期写成新的网络获取日期。

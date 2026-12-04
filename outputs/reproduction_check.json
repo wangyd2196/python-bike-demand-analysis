@@ -1,0 +1,14 @@
+{
+  "verification_date": "2026-12-04",
+  "python_script_full_run": "passed",
+  "notebook_full_run": "passed",
+  "execution_method": "Fresh Python process with sequential IPython execution and captured rich outputs",
+  "notebook_code_cells": 10,
+  "notebook_errors": 0,
+  "notebook_embedded_figures": 8,
+  "script_and_notebook_metrics_agree": true,
+  "metrics_agree_with_reviewed_report": true,
+  "metric_comparison_absolute_tolerance": 1e-08,
+  "selected_model": "HistGradientBoosting",
+  "notebook_elapsed_seconds": 69.56248979992233
+}
