@@ -1,4 +1,4 @@
-# Python 3.12. Analysis package versions verified in the execution environment.
+# Python 3.12. Verified versions for the reproducible analysis.
 numpy==2.5.5
 pandas==3.0.1
 scipy==1.18.1
@@ -7,13 +7,3 @@ scikit-learn==1.9.1
 joblib==1.6.0
 threadpoolctl==3.8.0
 Pillow==13.0.0
-
-# Notebook format, execution engine and kernel versions verified locally.
-nbformat==5.11.1
-nbclient==0.11.0
-ipykernel==7.4.0
-jupyter-client==8.10.0
-jupyter-core==5.9.1
-
-# Browser frontend. Release verified on the official PyPI project on 2026-12-04.
-jupyterlab==4.6.7

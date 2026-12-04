@@ -42,14 +42,6 @@ https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSe
 scikit-learn. HistGradientBoostingRegressor.
 https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html
 
-5. Notebook环境官方文档
-JupyterLab. Installation.
-https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html
-IPython. Installing the IPython kernel.
-https://ipython.readthedocs.io/en/stable/install/kernel_install.html
-JupyterLab 4.6.7发布信息（2026-12-03）：
-https://pypi.org/project/jupyterlab/4.6.7/
-
 口径核验
 — hour.csv实际为17379条、17列；day.csv为731天。UCI网页元数据中的17389与文件不符，样本量按文件读取。
 — 2011-01-01至2012-12-31应有17544个小时，发布文件缺165个小时。本项目不补零、不插值。

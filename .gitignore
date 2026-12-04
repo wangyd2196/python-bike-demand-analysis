@@ -5,14 +5,16 @@ venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
 
-# Notebook execution scratch directories and document QA intermediates
+# Local review artifacts and generated results
+report/
+notebooks/
+outputs/
+*.ipynb
+*.pdf
+*.docx
 _execution_qa/
 tmp/
-report/qa/
 ~$*.docx
 
 # Local credentials and operating-system files
@@ -24,4 +26,4 @@ report/qa/
 Thumbs.db
 desktop.ini
 
-# Original data, processed data, result tables and figures are intentionally tracked.
+# Original and processed data are intentionally tracked.

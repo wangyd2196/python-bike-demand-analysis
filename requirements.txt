@@ -1,2 +1,2 @@
-# One version list for both the command-line analysis and the Notebook.
+# Reproducible Python analysis dependencies.
 -r requirements-lock.txt
